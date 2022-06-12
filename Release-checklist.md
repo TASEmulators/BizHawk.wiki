@@ -31,6 +31,7 @@ Note that some of these can be done concurrently.
 	- `ReleaseDate` is overwritten by CI for release builds, but needs to be checked-in. `MainVersion` should be set to e.g. `"2.x.2"` after releasing 2.x.1.
 1. Update readme
 	- The version isn't explicitly written in any links or text, but the information itself might become outdated, especially the core list.
+1. Nix stuff?
 1. Hype
 	- TASVideos news, Discord, etc.
 
