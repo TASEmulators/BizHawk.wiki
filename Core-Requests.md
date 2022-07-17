@@ -28,6 +28,9 @@ Tracking as [#2031](https://github.com/TASEmulators/BizHawk/issues/2031).
 ## (Coleco Adam) MAME subset
 - can likely copy most Hawk-side code from MAME Arcade core
 
+## (Dreamcast) Flycast or Reicast
+Tracking as [#856](https://github.com/TASEmulators/BizHawk/issues/856).
+
 ## (Flash) Ruffle
 Tracking as [#2032](https://github.com/TASEmulators/BizHawk/issues/2032).
 
