@@ -44,3 +44,6 @@ Tracking as [#2032](https://github.com/TASEmulators/BizHawk/issues/2032).
 
 ### (Pokémon mini) GB Enhanced+ or PokeMini
 Tracking as [#3162](https://github.com/TASEmulators/BizHawk/issues/3162).
+
+### (PS2) PCSX2
+Tracking as [#3318](https://github.com/TASEmulators/BizHawk/issues/3318).
