@@ -1,5 +1,7 @@
 This page documents various emulator core candidates and specific user requests for systems.
 
+TODO merge in [Yoshi's list on GitLab](https://gitlab.com/TASVideos/BizHawk/-/snippets/1890492)
+
 ### (3DS) Citra
 Tracking as [#3180](https://github.com/TASEmulators/BizHawk/issues/3180).
 
