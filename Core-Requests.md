@@ -60,7 +60,7 @@ Tracking as [#3318](https://github.com/TASEmulators/BizHawk/issues/3318).
 - https://github.com/hrydgard/ppsspp https://ppsspp.org
 - C/C++; GPLv2+
 - Notes:
-	- PPSSPP has been proof-of-concept added to Bizhawk before, but it was deemed to complicated and too early in development. However, that was quite a while ago.
+	- PPSSPP has been proof-of-concept added to Bizhawk before, but it was deemed too complicated and too early in development. However, that was quite a while ago.
 	- Has a software rendering option which is fast enough; should probably go with that even if not Waterboxing.
 	- There has been some success with running PPSSPP standalone in libTAS, see [this forum thread](https://tasvideos.org/Forum/Topics/20542).
 - Other emulators:
