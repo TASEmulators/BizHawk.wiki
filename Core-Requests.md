@@ -3,10 +3,18 @@ This page documents various emulator core candidates and specific user requests 
 TODO merge in [Yoshi's list on GitLab](https://gitlab.com/TASVideos/BizHawk/-/snippets/1890492)
 
 ### (3DS) Citra
-Tracking as [#3180](https://github.com/TASEmulators/BizHawk/issues/3180).
+- https://github.com/citra-emu/citra https://citra-emu.org
+- C++; GPLv2+
+- Issues:
+	- [#3180](https://github.com/TASEmulators/BizHawk/issues/3180)
+- Notes:
+	- Citra has its own rerecording tools and Citra movies are acceptable on TASVideos.
 
 ### (Amiga) FS-UAE or WinUAE
-Tracking as [#2003](https://github.com/TASEmulators/BizHawk/issues/2003).
+- https://github.com/FrodeSolheim/fs-uae https://fs-uae.net (fork of http://winuae.net)
+- C/C++; GPLv2
+- Issues:
+	- [#2003](https://github.com/TASEmulators/BizHawk/issues/2003)
 
 ### (Atari 5200) Altirra or Atari800
 Tracking as [#3317](https://github.com/TASEmulators/BizHawk/issues/3317).
