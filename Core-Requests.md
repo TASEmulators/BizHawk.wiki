@@ -17,6 +17,9 @@ Tracking as [#1907](https://github.com/TASEmulators/BizHawk/issues/1907).
 ### (BBC Micro) beebjit or BeebEm or B-Em
 Tracking as [#2031](https://github.com/TASEmulators/BizHawk/issues/2031).
 
+### (Coleco Adam) MAME subset
+- can likely copy most Hawk-side code from MAME Arcade core
+
 ### (Flash) Ruffle
 Tracking as [#2032](https://github.com/TASEmulators/BizHawk/issues/2032).
 
