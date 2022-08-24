@@ -80,6 +80,12 @@ Tracking as [#3318](https://github.com/TASEmulators/BizHawk/issues/3318).
 ## (Symbian OS) EKA2L1
 Tracking as [#3364](https://github.com/TASEmulators/BizHawk/issues/3364).
 
+## (Wii U) Cemu
+- https://github.com/cemu-project/Cemu https://cemu.info/
+- C/C++; MPL2
+- Notes:
+	- Recently (August 2022) published as Free Software. Linux port [very much a WIP](https://github.com/cemu-project/Cemu/issues/1).
+
 ## (X68000) Virtual X86000
 - https://bitbucket.org/kazssym/libvm68k/src https://www.vx68k.org/vx68k
 - C++; GPLv3+
