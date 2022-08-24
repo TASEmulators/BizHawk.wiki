@@ -75,7 +75,7 @@ Tracking as [#3318](https://github.com/TASEmulators/BizHawk/issues/3318).
 	- Has a software rendering option which is fast enough; should probably go with that even if not Waterboxing.
 	- There has been some success with running PPSSPP standalone in libTAS, see [this forum thread](https://tasvideos.org/Forum/Topics/20542).
 - Other emulators:
-	- [cspspemu](https://github.com/cspspemu/cspspemu) in C#, unfortunately targets .NET Core
+	- [cspspemu](https://github.com/cspspemu/cspspemu) in C#, unfortunately targets .NET Core (can maybe use new AoT and exports features to make unmanaged core?)
 
 ## (Symbian OS) EKA2L1
 Tracking as [#3364](https://github.com/TASEmulators/BizHawk/issues/3364).
