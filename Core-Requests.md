@@ -77,6 +77,9 @@ Tracking as [#3318](https://github.com/TASEmulators/BizHawk/issues/3318).
 - Other emulators:
 	- [cspspemu](https://github.com/cspspemu/cspspemu) in C#, unfortunately targets .NET Core
 
+## (Symbian OS) EKA2L1
+Tracking as [#3364](https://github.com/TASEmulators/BizHawk/issues/3364).
+
 ## (X68000) Virtual X86000
 - https://bitbucket.org/kazssym/libvm68k/src https://www.vx68k.org/vx68k
 - C++; GPLv3+
