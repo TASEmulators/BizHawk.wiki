@@ -23,9 +23,6 @@ TODO merge in [Yoshi's list on GitLab](https://gitlab.com/TASVideos/BizHawk/-/sn
 ## (Atari 5200) Altirra or Atari800
 Tracking as [#3317](https://github.com/TASEmulators/BizHawk/issues/3317).
 
-## (Atari Jaguar) Virtual Jaguar or Phoenix
-Tracking as [#1907](https://github.com/TASEmulators/BizHawk/issues/1907).
-
 ## (BBC Micro) beebjit or BeebEm or B-Em
 Tracking as [#2031](https://github.com/TASEmulators/BizHawk/issues/2031).
 
