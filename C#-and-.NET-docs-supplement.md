@@ -1,5 +1,5 @@
 To save us repeating our complaints about the lack of proper documentation under each section, let's agree to gather all the frustration here:
-> AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+> AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
 
 ## Deceptive collection type names
 
@@ -10,6 +10,14 @@ To save us repeating our complaints about the lack of proper documentation under
 ## Featureset is determined by language level AND target
 
 see [feature matrix](https://github.com/TASEmulators/BizHawk/wiki/Available-C%23-and-.NET-features) page
+
+## MSBuild `Condition` placement
+
+On (older versions of?) VS, `Condition` is ignored if placed on a property. Create a new `<PropertyGroup/>`.
+
+## MSBuild property evaluation execution order
+
+When `<Import/>`ing a `.props` file, `ProjectDir` is unset (but `SolutionDir` *is* set, if applicable). Use `MSBuildProjectDirectory`.
 
 ## `String.GetHashCode` stability
 
