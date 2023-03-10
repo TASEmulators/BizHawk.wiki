@@ -20,11 +20,17 @@ TODO merge in [Yoshi's list on GitLab](https://gitlab.com/TASVideos/BizHawk/-/sn
 - Issues:
 	- [#2003](https://github.com/TASEmulators/BizHawk/issues/2003)
 
+## (Atari 2600) Atari2600Hawk or Stella
+Tracking as [#2001](https://github.com/TASEmulators/BizHawk/issues/2001).
+
 ## (Atari 5200) Altirra or Atari800
 Tracking as [#3317](https://github.com/TASEmulators/BizHawk/issues/3317).
 
 ## (BBC Micro) beebjit or BeebEm or B-Em
 Tracking as [#2031](https://github.com/TASEmulators/BizHawk/issues/2031).
+
+## (Commodore 64) C64Hawk or VICE
+Tracking as [#2002](https://github.com/TASEmulators/BizHawk/issues/2002).
 
 ## (Cave Story engine) NXEngine
 - https://nxengine.sourceforge.io (source distributed as archives)
