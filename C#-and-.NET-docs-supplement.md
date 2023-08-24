@@ -1,5 +1,5 @@
 To save us repeating our complaints about the lack of proper documentation under each section, let's agree to gather all the frustration here:
-> AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+> AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
 
 Contribute to [the official docs](https://github.com/dotnet/docs) if possible.
 
@@ -31,6 +31,11 @@ Use `MSBuildProjectDirectory`. Note that the latter doesn't include a trailing s
 [up-to-date docs on MSDN](https://learn.microsoft.com/en-us/nuget/consume-packages/install-use-packages-dotnet-cli)
 
 `dotnet list BizHawk.sln package --outdated` will list outdated `<PackageReference/>`s
+
+## NUL-terminated strings
+
+.NET will happily include NUL (`(char) 0`) in a string if you use `String..ctor(char[])`.
+WinForms' `Label.Text` stops reading at the first NUL for measurement/rendering, at least under Mono.
 
 ## `String.GetHashCode` stability
 
