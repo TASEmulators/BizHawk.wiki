@@ -1,4 +1,4 @@
-This wiki is for holding all the information that doesn't belong in EmuHawk's user manual (which doesn't exist yet, see [Yoshi's plans for documentation](https://gitlab.com/YoshiRulz/yoshis-hawk-thoughts/-/issues/46)). Things like:
+This wiki is for holding all the information that doesn't belong in EmuHawk's user manual (which doesn't exist yet, see [#3771](https://github.com/TASEmulators/BizHawk/issues/3771)). Things like:
 - design documentation for EmuHawk and the many libraries
 - notes for the various bespoke tools, compiler plugins, and scripts
 - future plans
