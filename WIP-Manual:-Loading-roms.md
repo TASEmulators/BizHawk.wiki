@@ -1,4 +1,4 @@
-> **NOTE**: These wiki pages are a **draft of the end-user manual for EmuHawk**.
+> **IMPORTANT**: These wiki pages are a **draft of the end-user manual for EmuHawk**.
 > The manual will not live here forever; once it's finished, each new release will include a copy in the download.
 >
 > The information on this page is accurate to **release 2.9.1** and will not reflect more recent changes.
