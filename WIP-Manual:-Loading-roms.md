@@ -1,8 +1,8 @@
 > **IMPORTANT**: These wiki pages are a **draft of the end-user manual for EmuHawk**.
 > The manual will not live here forever; once it's finished, each new release will include a copy in the download.
 >
-> The information on this page is accurate to **release 2.9.1** and will not reflect more recent changes.
-> It also may not be accurate to older versions.
+> This page was **written for release 2.9.1** and will not reflect more recent changes.
+> The information also may not be accurate to older versions.
 > Unless specified, all functions are available on every supported OS.
 
 EmuHawk supports [many formats](#TODO) of cart and disc images ('roms').
