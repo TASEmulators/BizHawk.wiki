@@ -26,6 +26,9 @@ Tracking as [#2001](https://github.com/TASEmulators/BizHawk/issues/2001).
 ## (Atari 5200) Altirra or Atari800
 Tracking as [#3317](https://github.com/TASEmulators/BizHawk/issues/3317).
 
+## (Atari ST) Hatari
+Tracking as [#3795](https://github.com/TASEmulators/BizHawk/issues/3795).
+
 ## (BBC Micro) beebjit or BeebEm or B-Em
 Tracking as [#2031](https://github.com/TASEmulators/BizHawk/issues/2031).
 
