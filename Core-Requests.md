@@ -98,7 +98,4 @@ Tracking as [#3364](https://github.com/TASEmulators/BizHawk/issues/3364).
 	- Recently (August 2022) published as Free Software. Linux port [very much a WIP](https://github.com/cemu-project/Cemu/issues/1).
 
 ## (X68000) Virtual X86000
-- https://bitbucket.org/kazssym/libvm68k/src https://www.vx68k.org/vx68k
-- C++; GPLv3+
-- Other emulators:
-	- [PX68K](https://github.com/hissorii/px68k) (in Japanese) in C/C++; no license, though the author granted RetroArch distribution rights
+Tracking as [#3804](https://github.com/TASEmulators/BizHawk/issues/3804).
