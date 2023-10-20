@@ -71,13 +71,10 @@ Tracking as [#2032](https://github.com/TASEmulators/BizHawk/issues/2032).
 Tracking as [#1288](https://github.com/TASEmulators/BizHawk/issues/1288).
 
 ## (NEC PC-8801) QUASI88
-- https://www.eonet.ne.jp/~showtime/quasi88/download.html (haven't translated it but this seems to be the original, source distributed as tarballs only)
-- again haven't translated it, but GitHub mirrors say C-lang, and RetroArch says 3-clause BSD
+Tracking as [#3809](https://github.com/TASEmulators/BizHawk/issues/3809).
 
 ## (NEC PC-9801) Neko Project II kai
-(the "kai" part literally means mod or remix, we'd probably use "NG" or "X" in English; original emu was linked on [homepage](https://domisan.sakura.ne.jp/article/np2kai/np2kai.html))
-- https://github.com/AZO234/NP2kai
-- C/C++; MIT
+Tracking as [#3809](https://github.com/TASEmulators/BizHawk/issues/3809).
 
 ## (Pokémon mini) GB Enhanced+ or PokeMini
 Tracking as [#3162](https://github.com/TASEmulators/BizHawk/issues/3162).
