@@ -18,6 +18,10 @@ This is not an exhaustive list; some cores that were in development, but were ne
 
 [Removed in 1.12.2](https://github.com/TASEmulators/BizHawk/commit/ffd743cac728e439560a0e1ea87fd62dc742ff4d).
 
+## (Genesis) Genplus-gx
+
+Outdated Waterboxed port replaced with up-to-date Waterboxed port [after 2.9.1](https://github.com/TASEmulators/BizHawk/commit/5cb1fe00423a7fe4997596bf0f3ccd6e0668ec19). It was [then wired up](https://github.com/TASEmulators/BizHawk/commit/9dcb84336e011af5cd00cead60542b8db17c549e) for SMS/GG.
+
 ## Libretro
 
 Our Libretro core adapter was [rewritten in 2.9](https://github.com/TASEmulators/BizHawk/commit/25fb816988491463ba9312f99f6cad04840fd86b).
