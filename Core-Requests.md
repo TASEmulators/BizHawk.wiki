@@ -5,14 +5,6 @@ TODO merge in [Yoshi's list on GitLab](https://gitlab.com/TASVideos/BizHawk/-/sn
 ## (3DO) 4DO
 Tracking as [#3865](https://github.com/TASEmulators/BizHawk/issues/3865).
 
-## (3DS) Citra
-- https://github.com/citra-emu/citra https://citra-emu.org
-- C++; GPLv2+
-- Issues:
-	- [#3180](https://github.com/TASEmulators/BizHawk/issues/3180)
-- Notes:
-	- Citra has its own rerecording tools and Citra movies are acceptable on TASVideos.
-
 ## (Atari 2600) Atari2600Hawk or Stella
 Tracking as [#2001](https://github.com/TASEmulators/BizHawk/issues/2001).
 
