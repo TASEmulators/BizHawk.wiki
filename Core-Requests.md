@@ -13,12 +13,6 @@ Tracking as [#3865](https://github.com/TASEmulators/BizHawk/issues/3865).
 - Notes:
 	- Citra has its own rerecording tools and Citra movies are acceptable on TASVideos.
 
-## (Amiga) FS-UAE or WinUAE
-- https://github.com/FrodeSolheim/fs-uae https://fs-uae.net (fork of http://winuae.net)
-- C/C++; GPLv2
-- Issues:
-	- [#2003](https://github.com/TASEmulators/BizHawk/issues/2003)
-
 ## (Atari 2600) Atari2600Hawk or Stella
 Tracking as [#2001](https://github.com/TASEmulators/BizHawk/issues/2001).
 
