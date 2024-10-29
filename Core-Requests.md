@@ -24,6 +24,9 @@ Tracking as [#2002](https://github.com/TASEmulators/BizHawk/issues/2002).
 - https://nxengine.sourceforge.io (source distributed as archives)
 - C++; GPLv3
 
+## (CHIP-8) CubeChip-SDL or Cadmium
+Tracking as [#4101](https://github.com/TASEmulators/BizHawk/issues/4101).
+
 ## (Coleco Adam) MAME subset
 - can likely copy most Hawk-side code from MAME Arcade core
 
