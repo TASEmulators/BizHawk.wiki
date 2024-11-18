@@ -49,7 +49,7 @@ The same steps, but abridged.
 1. Push `release` (+ download and repackage builds)
 1. Run VirusTotal
 1. Create Release (+ tag)
-1. That's it. Don't touch `VersionInfo.MainVersion`.
+1. That's it. Don't touch `VersionInfo.MainVersion`. Don't update any docs "for latest release" on the repo or on TASVideos.
 
 ### Changelog structure
 (see "Write the changelog" above)
