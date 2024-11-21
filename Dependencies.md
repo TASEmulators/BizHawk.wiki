@@ -15,8 +15,10 @@ red | *Framework* via *Standard*&dagger;
 
 <details>
 <summary>source</summary>
+
 For use with Graphviz' `dot`.
 
+<!-- backlink: https://gitlab.com/TASVideos/BizHawk/-/snippets/1886666 -->
 ```dot
 // BizHawk project dependency graph as of 2.10 RC1
 digraph G {
