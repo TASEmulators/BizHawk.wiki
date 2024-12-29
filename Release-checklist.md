@@ -61,16 +61,6 @@ The cores under "Other cores:" are in alphabetical order, new/graduating aren't.
 The changes should be sorted with the most important first, but that's kinda subjective so don't try too hard.
 Obviously, omit empty headings.
 ```
-- Misc. changes to EmuHawk:
-	- change
-- Linux port:
-	- change
-- TAStudio:
-	- change
-- Lua/ApiHawk:
-	- change
-- DiscoHawk:
-	- change
 - New and graduating cores:
 	- new core:
 		- change
@@ -81,4 +71,14 @@ Obviously, omit empty headings.
 		- change
 	- another core:
 		- change
+- Misc. changes to EmuHawk:
+	- change
+- Linux port:
+	- change
+- TAStudio:
+	- change
+- Lua/ApiHawk:
+	- change
+- DiscoHawk:
+	- change
 ```
