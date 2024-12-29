@@ -18,7 +18,7 @@ Note that some of these can be done concurrently.
 1. Create a "Release" on GitHub
 	- Check the date—if it's April 1st or thereabouts, ABORT MISSION. Seriously, it's just not worth it.
 	- Set it to create a new tag.
-	- Take the `package_release_*` artifacts you've already downloaded, replace "VERSIONHERE" in the filenames, recompress the Linux release as `.tar.gz`, and attach them to the Release.
+	- Take the `package_release_*` artifacts you've already downloaded, replace "VERSIONHERE" in the filenames, [recompress the Linux release as `.tar.gz`](https://github.com/TASEmulators/BizHawk/issues/4126), and attach them to the Release.
 	- For the description, list any new or graduating cores, optionally some large improvements, and if the Windows prereq installer was updated link that too.
 	- Click "Publish" and pray.
 1. Update Issues, Labels, and Milestone on GitHub
