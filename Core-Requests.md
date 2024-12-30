@@ -33,6 +33,9 @@ Tracking as [#4101](https://github.com/TASEmulators/BizHawk/issues/4101).
 ## (Dreamcast) Flycast or Reicast
 Tracking as [#856](https://github.com/TASEmulators/BizHawk/issues/856).
 
+## (DOOM) Chocolate Doom
+Tracking as [#4149](https://github.com/TASEmulators/BizHawk/issues/4149).
+
 ## (Flash) Ruffle
 Tracking as [#2032](https://github.com/TASEmulators/BizHawk/issues/2032).
 
