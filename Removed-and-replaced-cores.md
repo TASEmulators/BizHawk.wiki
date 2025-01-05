@@ -30,6 +30,10 @@ Our Libretro core adapter was [rewritten in 2.9](https://github.com/TASEmulators
 
 A non-Waterboxed melonDS port was replaced with a from-scratch (and Waterboxed) port [in 2.7](https://github.com/TASEmulators/BizHawk/commit/41128abc37018de96cf2aba08cb04d9654d8a6b9).
 
+## (NES) QuickNes
+
+Our fork of QuickNes was replaced with eien86's quickerNES port [in 2.10](https://github.com/TASEmulators/BizHawk/commit/9c4a818423084ab26d292a07772fadd393d2d693).
+
 ## (Saturn) Yabause
 
 [Removed in 2.0](https://github.com/TASEmulators/BizHawk/commit/e73157bb4976bfd916bfc0da21973000869cf4eb). Present in 1.x backports through 1.13.2.
