@@ -20,7 +20,7 @@ Note that some of these can be done concurrently.
 	- Set it to create a new tag.
 	- Take the `package_release_*` artifacts you've already downloaded, replace "VERSIONHERE" in the filenames, [recompress the Linux release as `.tar.gz`](https://github.com/TASEmulators/BizHawk/issues/4126), and attach them to the Release.
 		- `unzip BizHawk-VERSIONHERE-linux-x64.tar.zip`; `mv BizHawk-linux-x64-*.tar <final filename>`; `gzip -9 <final filename>` (this deletes the `.tar` when it's done, but `unzip` didn't delete the `.zip`)
-	- For the description, list any new or graduating cores, optionally some large improvements, and if the Windows prereq installer was updated link that too.
+	- For the description, list any new or graduating cores, and optionally some large improvements.
 	- Click "Publish" and pray.
 1. Update Issues, Labels, and Milestone on GitHub
 	- (where this release will be 2.x.1)
