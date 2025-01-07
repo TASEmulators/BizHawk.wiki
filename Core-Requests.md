@@ -5,9 +5,6 @@ TODO merge in [Yoshi's list on GitLab](https://gitlab.com/TASVideos/BizHawk/-/sn
 ## (3DO) 4DO
 Tracking as [#3865](https://github.com/TASEmulators/BizHawk/issues/3865).
 
-## (Atari 2600) Atari2600Hawk or Stella
-Tracking as [#2001](https://github.com/TASEmulators/BizHawk/issues/2001).
-
 ## (Atari 5200) Altirra or Atari800
 Tracking as [#3317](https://github.com/TASEmulators/BizHawk/issues/3317).
 
