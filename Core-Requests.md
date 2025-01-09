@@ -74,7 +74,7 @@ Tracking as [#3162](https://github.com/TASEmulators/BizHawk/issues/3162).
 Tracking as [#3318](https://github.com/TASEmulators/BizHawk/issues/3318).
 
 ## (PSP) PPSSPP
-Tracking as [#3536](https://github.com/TASEmulators/BizHawk/issues/3536).
+Tracking as [#4179](https://github.com/TASEmulators/BizHawk/issues/4179).
 
 ## (Symbian OS) EKA2L1
 Tracking as [#3364](https://github.com/TASEmulators/BizHawk/issues/3364).
