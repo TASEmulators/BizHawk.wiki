@@ -1,4 +1,5 @@
 This page documents various emulator core candidates and specific user requests for systems.
+Not listed are suggestions for systems we already cover; check [the `Request: New core/port/re-port` label](https://github.com/TASEmulators/BizHawk/labels/Request%3A%20New%20core%2Fport%2Fre-port) to see all discussions.
 
 TODO merge in [Yoshi's list on GitLab](https://gitlab.com/TASVideos/BizHawk/-/snippets/1890492)
 
