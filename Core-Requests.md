@@ -76,8 +76,14 @@ Tracking as [#3318](https://github.com/TASEmulators/BizHawk/issues/3318).
 ## (PSP) PPSSPP
 Tracking as [#4179](https://github.com/TASEmulators/BizHawk/issues/4179).
 
+## (SCUMM) ScummVM
+Tracking as [#3857](https://github.com/TASEmulators/BizHawk/issues/3857).
+
 ## (Symbian OS) EKA2L1
 Tracking as [#3364](https://github.com/TASEmulators/BizHawk/issues/3364).
+
+## (TI-99/4) TI-99/Sim
+Tracking as [#3592](https://github.com/TASEmulators/BizHawk/issues/3592).
 
 ## (Wii U) Cemu
 - https://github.com/cemu-project/Cemu https://cemu.info/
