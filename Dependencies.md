@@ -19,7 +19,7 @@ red | *Framework* via *Standard*&dagger;
 For use with Graphviz' `dot`.
 
 ```dot
-// BizHawk project dependency graph as of 2.10 RC1
+// BizHawk project dependency graph as of 2.10
 digraph G {
 	bgcolor = "transparent";
 	fontcolor = "#FFFFFF";
