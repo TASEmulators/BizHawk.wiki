@@ -1,6 +1,6 @@
 # Main solution
 
-Graph of `<ProjectReference/>`s, as of 2.10 RC1:
+Graph of `<ProjectReference/>`s, as of 2.10:
 ![bizhawk.dot.png](https://github.com/user-attachments/assets/62ba6488-af99-4652-9c22-c2b6716b3963)
 
 Color | Legend
