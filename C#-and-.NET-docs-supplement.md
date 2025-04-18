@@ -117,7 +117,7 @@ public static ReadOnlySpan<TTo> UnsafeDowncast<TFrom, TTo>(ReadOnlySpan<TFrom> s
 ## MSBuild `Condition` placement
 
 On (older versions of?) VS, `Condition` is ignored if placed on a property/item.
-It's also ignored if placed on a `<PackageReference/>` (according to [docs](https://learn.microsoft.com/en-us/nuget/consume-packages/package-references-in-project-files#adding-a-packagereference-condition) circa .NET 8).
+It's also limited to a certain subset of expressions when placed on a `<PackageReference/>` (according to [docs](https://learn.microsoft.com/en-us/nuget/consume-packages/package-references-in-project-files#adding-a-packagereference-condition) circa .NET 8).
 Create a dedicated `<PropertyGroup/>`/`<ItemGroup/>`.
 
 ## MSBuild project evaluation (without build)
