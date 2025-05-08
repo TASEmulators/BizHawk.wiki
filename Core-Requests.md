@@ -77,6 +77,9 @@ Tracking as [#3318](https://github.com/TASEmulators/BizHawk/issues/3318).
 ## (PSP) PPSSPP
 Tracking as [#4179](https://github.com/TASEmulators/BizHawk/issues/4179).
 
+## (RPG Maker 2000/2003) EasyRPG Player
+Tracking as [#4306](https://github.com/TASEmulators/BizHawk/issues/4306).
+
 ## (SCUMM) ScummVM
 Tracking as [#3857](https://github.com/TASEmulators/BizHawk/issues/3857).
 
