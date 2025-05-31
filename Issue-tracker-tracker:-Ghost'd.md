@@ -1,4 +1,4 @@
-Currently using [`~Ghost'd`](https://github.com/TASEmulators/BizHawk/issues?q=label%3AGhost'd) to track all issues/PRs "by @ghost" (author deleted their acc.)—at Spike's request, that *includes those which have been identified*.
+Currently using [`~Ghost'd`](https://github.com/TASEmulators/BizHawk/issues?q=label%3A%22Ghost%27d%22) to track all issues/PRs "by @ghost" (author deleted their acc.)—at Spike's request, that *includes those which have been identified*.
 
 @<!---->anishvundela:
 - [#1658](https://github.com/TASEmulators/BizHawk/issues/1658)
