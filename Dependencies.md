@@ -11,7 +11,7 @@ red | *Framework* via *Standard*&dagger;
 
 `-NRT` on a project indicates it has [nullable reference types](https://docs.microsoft.com/en-us/dotnet/csharp/nullable-references) disabled by default.
 
-&dagger; doesn't cause issues if the *Standard* library is itself consumed in a *Framework* library or executable
+&dagger; doesn't cause issues if the *Standard* library is itself consumed in a *Framework* library or executable, see [docs](https://learn.microsoft.com/en-us/dotnet/core/porting/third-party-deps#net-framework-compatibility-mode)
 
 <details>
 <summary>source</summary>
