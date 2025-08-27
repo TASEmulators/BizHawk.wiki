@@ -126,10 +126,12 @@ Create a dedicated `<PropertyGroup/>`/`<ItemGroup/>`.
 
 Example:
 ```
-$> dotnet publish --getProperty:IsTargetingNetFramework src/BizHawk.Emulation.Common/BizHawk.Emulation.Common.csproj 
-False
-$> dotnet publish --getProperty:IsTargetingNetFramework src/BizHawk.WinForms.Controls/BizHawk.WinForms.Controls.csproj 
-True
+$> dotnet publish --getProperty:TargetFrameworkIdentifier src/BizHawk.Emulation.Common/BizHawk.Emulation.Common.csproj
+.NETStandard
+$> dotnet publish --getProperty:TargetFrameworkIdentifier src/BizHawk.WinForms.Controls/BizHawk.WinForms.Controls.csproj
+.NETFramework
+$> dotnet publish --getProperty:TargetFrameworkIdentifier -p:ExecProjTargetFrameworkOverride=net8.0 src/BizHawk.WinForms.Controls/BizHawk.WinForms.Controls.csproj
+.NETCoreApp
 ```
 
 ## MSBuild path properties
