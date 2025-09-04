@@ -37,7 +37,7 @@ The enabled Analyzers are:
 - .NET SDK
 	- `Microsoft.CodeAnalysis.NetAnalyzers`, [docs](https://learn.microsoft.com/en-us/dotnet/fundamentals/code-analysis/quality-rules/)
 	- [docs](https://learn.microsoft.com/en-us/dotnet/fundamentals/code-analysis/style-rules/) for `IDExxxx`
-	- `Nullable` polyfill
+	- NRTs, including attributes thanks to `Nullable` polyfill
 - `DotNetAnalyzers.DocumentationAnalyzers`, [docs](https://github.com/DotNetAnalyzers/DocumentationAnalyzers/blob/master/DOCUMENTATION.md)
 - `Menees.Analyzers`, [docs](https://github.com/menees/Analyzers/blob/master/README.md)
 - `Meziantou.Analyzer`, [docs](https://github.com/meziantou/Meziantou.Analyzer/blob/main/README.md)
