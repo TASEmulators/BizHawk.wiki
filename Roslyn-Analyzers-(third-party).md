@@ -41,6 +41,7 @@ The enabled Analyzers are:
 - `DotNetAnalyzers.DocumentationAnalyzers`, [docs](https://github.com/DotNetAnalyzers/DocumentationAnalyzers/blob/master/DOCUMENTATION.md)
 - `Menees.Analyzers`, [docs](https://github.com/menees/Analyzers/blob/master/README.md)
 - `Meziantou.Analyzer`, [docs](https://github.com/meziantou/Meziantou.Analyzer/blob/main/README.md)
+- `MSTest.Analyzers`, [docs](https://github.com/microsoft/testfx/blob/main/src/Analyzers/MSTest.Analyzers/AnalyzerReleases.Shipped.md)
 - `Roslynator.Analyzers`, [docs](https://josefpihrt.github.io/docs/roslynator/analyzers/)
 - `StyleCop.Analyzers`, [docs](https://github.com/DotNetAnalyzers/StyleCopAnalyzers/tree/master/documentation)
 - `Microsoft.CodeAnalysis.BannedApiAnalyzers` (only enabled in main solution), [docs](https://github.com/dotnet/roslyn/blob/main/src/RoslynAnalyzers/Microsoft.CodeAnalysis.BannedApiAnalyzers/BannedApiAnalyzers.Help.md)
