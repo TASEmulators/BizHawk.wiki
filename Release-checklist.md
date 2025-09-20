@@ -12,15 +12,14 @@ Note that some of these can be done concurrently.
 1. Check the [Windows end-of-life schedule](https://endoflife.date/windows) and if necessary, update the checker and the readme.
 1. Update `VersionInfo.MainVersion` if it was set for a point release but this will be a minor release
 1. Update the `release` branch to point to `master`
-	- [GitLab CI](https://gitlab.com/TASVideos/BizHawk/-/pipelines?page=1&scope=all&ref=release) will build the `release` branch shortly after pushing it.
+	- [GitHub CI](https://github.com/TASEmulators/BizHawk/actions/workflows/release.yml) will build the `release` branch after pushing it.
 1. Check for AV false positives
 	- Separately upload the Windows release archive and `EmuHawk.exe` alone to [VirusTotal](https://www.virustotal.com/gui/home/upload). A false positive from the Microsoft engine is the only one that really matters. (And there's no need to check the Linux release since bad AV isn't a concern there.)
 	- If it does happen... add a random `<EmbeddedResource/>` to the assembly or something and try again idk ¯\\\_(ツ)\_/¯
 1. Create a "Release" on GitHub
 	- Check the date—if it's April 1st or thereabouts, ABORT MISSION. Seriously, it's just not worth it.
 	- Set it to create a new tag.
-	- Take the `package_release_*` artifacts you've already downloaded, replace "VERSIONHERE" in the filenames, [recompress the Linux release as `.tar.gz`](https://github.com/TASEmulators/BizHawk/issues/4126), and attach them to the Release.
-		- `unzip BizHawk-VERSIONHERE-linux-x64.tar.zip`; `mv BizHawk-linux-x64-*.tar <final filename>`; `gzip -9 <final filename>` (this deletes the `.tar` when it's done, but `unzip` didn't delete the `.zip`)
+	- Take the `[BizHawk-*-release](https://github.com/TASEmulators/BizHawk/actions/workflows/release.yml)` artifacts you've already downloaded, unzip the contents, and attach them to the Release.
 	- For the description, list any new or graduating cores, and optionally some large improvements.
 	- Click "Publish" and pray.
 1. Update Issues, Labels, and Milestone on GitHub
