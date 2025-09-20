@@ -19,7 +19,7 @@ Note that some of these can be done concurrently.
 1. Create a "Release" on GitHub
 	- Check the date—if it's April 1st or thereabouts, ABORT MISSION. Seriously, it's just not worth it.
 	- Set it to create a new tag.
-	- Take the `[BizHawk-*-release](https://github.com/TASEmulators/BizHawk/actions/workflows/release.yml)` artifacts you've already downloaded, unzip the contents, and attach them to the Release.
+	- Take the [BizHawk-*-release](https://github.com/TASEmulators/BizHawk/actions/workflows/release.yml) artifacts you've already downloaded, unzip the contents, and attach them to the Release.
 	- For the description, list any new or graduating cores, and optionally some large improvements.
 	- Click "Publish" and pray.
 1. Update Issues, Labels, and Milestone on GitHub
