@@ -1,7 +1,7 @@
 # Main solution
 
-Graph of `<ProjectReference/>`s, as of 2.10:
-![bizhawk.dot.png](https://github.com/user-attachments/assets/62ba6488-af99-4652-9c22-c2b6716b3963)
+Graph of `<ProjectReference/>`s, as of 2.10:  
+<img width="800" alt="bizhawk.dot.png" src="https://github.com/user-attachments/assets/686950a2-f3fa-4f64-a151-cca8f1bbf11e" />
 
 Color | Legend
 --:|:--
@@ -19,7 +19,7 @@ red | *Framework* via *Standard*&dagger;
 For use with Graphviz' `dot`.
 
 ```dot
-// BizHawk project dependency graph as of 2.10
+// BizHawk project dependency graph as of 2.11
 digraph G {
 	bgcolor = "transparent";
 	fontcolor = "#FFFFFF";
@@ -54,12 +54,16 @@ digraph G {
 			"BizHawk.Bizware.Test" [ label = "bh.Bizware.Test" ];
 			"BizHawk.Client.DiscoHawk" [ label = "bh.cl.DiscoHawk -NRT" ];
 			"BizHawk.Client.EmuHawk" [ label = "bh.cl.EmuHawk -NRT" ];
-			subgraph cluster_test {
-				label = "Test projects";
-				"BizHawk.Tests";
-				"BizHawk.Tests.Testroms.GB" [ label = "bh.ts.Testroms.GB" ];
-				"BizHawk.Tests.Testroms.GB.GambatteSuite" [ label = "bh.ts.Testroms.GB.GambatteSuite" ];
-			}
+		}
+		subgraph cluster_test {
+			bgcolor = "#3F3F3F7F";
+			color = "#FFFFFF7F";
+			label = "Test projects";
+			"BizHawk.Tests.Client.Common" [ label = "bh.Tests.Client.Common" ];
+			"BizHawk.Tests.Common" [ label = "bh.Tests.Common" ];
+			"BizHawk.Tests.Emulation.Common" [ label = "bh.Tests.Emulation.Common" ];
+			"BizHawk.Tests.Testroms.GB" [ label = "bh.ts.Testroms.GB" ];
+			"BizHawk.Tests.Testroms.GB.GambatteSuite" [ label = "bh.ts.Testroms.GB.GambatteSuite" ];
 		}
 	}
 
@@ -67,15 +71,18 @@ digraph G {
 		edge [ color = "#007F00"; ];
 		"BizHawk.Bizware.Graphics" -> "BizHawk.Bizware.Graphics.Controls";
 		"BizHawk.Bizware.Graphics" -> "BizHawk.Client.Common";
+		"BizHawk.Bizware.Input" -> "BizHawk.Client.Common";
 		"BizHawk.Client.Common" -> "BizHawk.Bizware.Audio";
-		"BizHawk.Client.Common" -> "BizHawk.Bizware.Input";
-		"BizHawk.Client.Common" -> "BizHawk.Tests";
+		"BizHawk.Client.Common" -> "BizHawk.Tests.Client.Common";
 		"BizHawk.Client.Common" -> "BizHawk.Tests.Testroms.GB";
 		"BizHawk.Common" -> "BizHawk.BizInvoke";
 		"BizHawk.Common" -> "BizHawk.Bizware.Graphics";
+		"BizHawk.Common" -> "BizHawk.Bizware.Input";
 		"BizHawk.Common" -> "BizHawk.Emulation.DiscSystem";
+		"BizHawk.Common" -> "BizHawk.Tests.Common";
 		"BizHawk.Common" -> "BizHawk.WinForms.Controls";
 		"BizHawk.Emulation.Common" -> "BizHawk.Emulation.Cores";
+		"BizHawk.Emulation.Common" -> "BizHawk.Tests.Emulation.Common";
 		"BizHawk.Emulation.Cores" -> "BizHawk.Client.Common";
 		"BizHawk.Emulation.DiscSystem" -> "BizHawk.Client.DiscoHawk";
 		"BizHawk.Emulation.DiscSystem" -> "BizHawk.Emulation.Cores";
@@ -87,7 +94,8 @@ digraph G {
 		"BizHawk.Bizware.Audio" -> "BizHawk.Client.EmuHawk";
 		"BizHawk.Bizware.Graphics.Controls" -> "BizHawk.Bizware.Test";
 		"BizHawk.Bizware.Graphics.Controls" -> "BizHawk.Client.EmuHawk";
-		"BizHawk.Bizware.Input" -> "BizHawk.Client.EmuHawk";
+		"BizHawk.Tests.Common" -> "BizHawk.Tests.Client.Common";
+		"BizHawk.Tests.Common" -> "BizHawk.Tests.Emulation.Common";
 		"BizHawk.Tests.Testroms.GB" -> "BizHawk.Tests.Testroms.GB.GambatteSuite";
 		"BizHawk.WinForms.Controls" -> "BizHawk.Client.EmuHawk";
 	}
