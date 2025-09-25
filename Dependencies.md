@@ -1,7 +1,7 @@
 # Main solution
 
 Graph of `<ProjectReference/>`s, as of 2.10:  
-<img width="800" alt="bizhawk.dot.png" src="https://github.com/user-attachments/assets/686950a2-f3fa-4f64-a151-cca8f1bbf11e" />
+<img width="800" alt="bizhawk.dot.png" src="https://github.com/user-attachments/assets/1f3e2b4d-01df-4f68-bb03-1558fd2df8a4" />
 
 Color | Legend
 --:|:--
@@ -32,28 +32,28 @@ digraph G {
 	node [ fontcolor = "#FFFFFF"; fontname = "Arial"; shape = "box"; style = "filled"; ];
 	subgraph netstandard {
 		node [ color = "#007F00"; ];
-		"BizHawk.Bizware.Audio" [ label = "bh.Bizware.Audio -NRT" ];
-		"BizHawk.Bizware.Graphics" [ label = "bh.Bizware.Graphics -NRT" ];
-		"BizHawk.Bizware.Input" [ label = "bh.Bizware.Input -NRT" ];
-		"BizHawk.Client.Common" [ label = "bh.Client.Common -NRT" ];
+		"BizHawk.Bizware.Audio" [ label = "bh.Bizware.Audio\n-NRT" ];
+		"BizHawk.Bizware.Graphics" [ label = "bh.Bizware.Graphics\n-NRT" ];
+		"BizHawk.Bizware.Input" [ label = "bh.Bizware.Input\n-NRT" ];
+		"BizHawk.Client.Common" [ label = "bh.Client.Common\n-NRT" ];
 		"BizHawk.Common";
 		"BizHawk.Emulation.Common" [ label = "bh.Emulation.Common" ];
-		"BizHawk.Emulation.Cores" [ label = "bh.Emulation.Cores -NRT" ];
-		"BizHawk.Emulation.DiscSystem" [ label = "bh.Emulation.DiscSystem -NRT" ];
+		"BizHawk.Emulation.Cores" [ label = "bh.Emulation.Cores\n-NRT" ];
+		"BizHawk.Emulation.DiscSystem" [ label = "bh.Emulation.DiscSystem\n-NRT" ];
 	}
 
 	subgraph netframework {
 		node [ color = "#00009F"; ];
 		"BizHawk.BizInvoke";
-		"BizHawk.Bizware.Graphics.Controls" [ label = "bh.Bizware.Graphics.Controls -NRT" ];
+		"BizHawk.Bizware.Graphics.Controls" [ label = "bh.Bizware.Graphics.Controls\n-NRT" ];
 		"BizHawk.WinForms.Controls" [ label = "bh.WinForms.Controls" ];
 		subgraph cluster_executable {
 			bgcolor = "#3F3F3F7F";
 			color = "#FFFFFF7F";
 			label = "Executable projects";
 			"BizHawk.Bizware.Test" [ label = "bh.Bizware.Test" ];
-			"BizHawk.Client.DiscoHawk" [ label = "bh.cl.DiscoHawk -NRT" ];
-			"BizHawk.Client.EmuHawk" [ label = "bh.cl.EmuHawk -NRT" ];
+			"BizHawk.Client.DiscoHawk" [ label = "bh.cl.DiscoHawk\n-NRT" ];
+			"BizHawk.Client.EmuHawk" [ label = "bh.cl.EmuHawk\n-NRT" ];
 		}
 		subgraph cluster_test {
 			bgcolor = "#3F3F3F7F";
