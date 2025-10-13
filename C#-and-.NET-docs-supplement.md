@@ -182,6 +182,7 @@ As Jon Skeet himself explains [here](https://stackoverflow.com/a/11039703), "Eve
 ## `String.GetHashCode` stability
 
 The `GetHashCode` implementation for strings does not reflect the string's contents, and as such, the hash not stable between program instances.
+We have [a `StableStringHash` extension](https://github.com/TASEmulators/BizHawk/blob/de09c513cc8bdb31ecbe03831b36cb0303bc59d2/src/BizHawk.Common/Extensions/StringExtensions.cs#L125) copied from MSBuild.
 
 It seems that `Guid`'s implementation *is* stable across instances, and even across Mono and .NET 6+ implementations. It also gives `0` for `Guid.Empty` which is nice.
 
