@@ -190,6 +190,10 @@ It seems that `Guid`'s implementation *is* stable across instances, and even acr
 
 [Docs for `Color`](https://learn.microsoft.com/dotnet/api/system.drawing.color?view=netframework-4.8) don't include any pictures, so [here's a nice chart](https://user-images.githubusercontent.com/13409956/226146254-9a6fc384-c822-41e8-ae6a-3106f9e2986c.svg).
 
+## `System.Drawing.Text.GenericFontFamilies` rendered
+
+![GenericFontFamilies_Mono](https://github.com/user-attachments/assets/ce6f82e3-2908-416d-ba4e-8e15a9373a73)
+
 ## `System.Drawing.SystemIcons` rendered
 
 [Docs for `SystemIcons`](https://learn.microsoft.com/dotnet/api/system.drawing.systemicons?view=netframework-4.8) don't include any pictures, so here they are (Win10, Mono 6.12.x):
