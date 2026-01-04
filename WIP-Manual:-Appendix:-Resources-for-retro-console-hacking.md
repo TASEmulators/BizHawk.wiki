@@ -12,6 +12,10 @@
 	- https://github.com/ps2homebrew/PS2Ident
 	- https://3ds.hacks.guide/dumping-titles-and-game-cartridges.html
 	- [redump.org for disc-based systems](https://web.archive.org/web/20251011075637/http://wiki.redump.org/index.php?title=Dumping_Guides) ([unsecure original](http://wiki.redump.org/index.php?title=Dumping_Guides))
+	- interface hardware:
+		- https://infiniteneslives.com/inlretro.php
+		- https://www.epilogue.co/product/sn-operator
+		- https://github.com/sanni/cartreader
 - homebrew dev:
 	- N64 https://n64.dev/
 	- NES https://www.nesdev.org/wiki/Nesdev_Wiki
