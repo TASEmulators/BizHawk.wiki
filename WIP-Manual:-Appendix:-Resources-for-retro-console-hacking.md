@@ -11,6 +11,7 @@
 	- (PSX) https://github.com/ShendoXT/biosdumper
 	- https://github.com/ps2homebrew/PS2Ident
 	- https://3ds.hacks.guide/dumping-titles-and-game-cartridges.html
+	- https://web.archive.org/web/20240228001633/https://citra-emu.org/wiki/dumping-system-archives-and-the-shared-fonts-from-a-3ds-console/
 	- [redump.org for disc-based systems](https://web.archive.org/web/20251011075637/http://wiki.redump.org/index.php?title=Dumping_Guides) ([unsecure original](http://wiki.redump.org/index.php?title=Dumping_Guides))
 	- interface hardware:
 		- https://infiniteneslives.com/inlretro.php
