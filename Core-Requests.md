@@ -43,6 +43,10 @@ Tracking as [#3809](https://github.com/TASEmulators/BizHawk/issues/3809).
 ## (NEC PC-9801) Neko Project II kai
 Tracking as [#3809](https://github.com/TASEmulators/BizHawk/issues/3809).
 
+## (Neo Geo CD) NeoCD-Libretro
+- https://github.com/libretro/neocd_libretro
+- C++ (Libretro API); GPLv3
+
 ## (Pokémon mini) GB Enhanced+ or PokeMini
 Tracking as [#3162](https://github.com/TASEmulators/BizHawk/issues/3162).
 
