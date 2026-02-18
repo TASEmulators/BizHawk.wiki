@@ -3,6 +3,10 @@ Not listed are suggestions for systems we already cover; check [the `Request: Ne
 
 TODO merge in [Yoshi's list on GitLab](https://gitlab.com/TASVideos/BizHawk/-/snippets/1890492)
 
+## (Acorn Archimedes) ArcEm
+- https://github.com/ArcEm-emu/ArcEm
+- C; GPLv2
+
 ## (Atari 5200) Altirra or Atari800
 Tracking as [#3317](https://github.com/TASEmulators/BizHawk/issues/3317).
 
