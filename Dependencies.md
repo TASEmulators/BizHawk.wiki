@@ -1,6 +1,6 @@
 # Main solution
 
-Graph of `<ProjectReference/>`s, as of 2.10:  
+Graph of `<ProjectReference/>`s, as of 2.10 (TODO [change in 2.11.1 dev](https://github.com/TASEmulators/BizHawk/commit/bdbf4c26cb3e1e81547b8f992230d2e4170bad30)):  
 <img width="800" alt="bizhawk.dot.png" src="https://github.com/user-attachments/assets/1f3e2b4d-01df-4f68-bb03-1558fd2df8a4" />
 
 Color | Legend
