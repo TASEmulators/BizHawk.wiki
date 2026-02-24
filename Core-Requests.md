@@ -57,9 +57,6 @@ Tracking as [#3162](https://github.com/TASEmulators/BizHawk/issues/3162).
 ## (PS2) PCSX2
 Tracking as [#3318](https://github.com/TASEmulators/BizHawk/issues/3318).
 
-## (PSP) PPSSPP
-Tracking as [#4179](https://github.com/TASEmulators/BizHawk/issues/4179).
-
 ## (Quake) WinQuake or Chocolate Quake
 Tracking as [#4345](https://github.com/TASEmulators/BizHawk/issues/4345).
 
