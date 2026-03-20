@@ -23,6 +23,9 @@ Tracking as [#2002](https://github.com/TASEmulators/BizHawk/issues/2002).
 - https://nxengine.sourceforge.io (source distributed as archives)
 - C++; GPLv3
 
+## (CD-i) CeDImu
+Tracking as [#4664](https://github.com/TASEmulators/BizHawk/issues/4664).
+
 ## (CHIP-8) CubeChip-SDL or Cadmium
 Tracking as [#4101](https://github.com/TASEmulators/BizHawk/issues/4101).
 
